@@ -5,7 +5,7 @@
     "email": "snbhat0708@gmail.com",
     "url": "https://blog.homeserverfail.in",
     "phone": "+91 93192 25818",
-    "summary": "DevSecOps and Cloud Security Engineer with 4+ years securing the SDLC, cloud infrastructure, and Kubernetes environments across AWS and GCP. Built a CI security scanner running across all company repositories (Syft, Grype, Gitleaks, Bearer CLI), GitHub Actions CI/CD pipelines, and reusable Terraform modules and Terragrunt repositories, and automated security operations with Python/Bash and API-driven SOAR workflows. Reduced high/critical vulnerability findings by 75-80%, cut AWS costs by ~25-30%, and supported a SOC 2 Type 2 audit. Background in VAPT, security monitoring and incident response (Wazuh, Google Security Operations), and AI/LLM security testing (OWASP Top 10 for LLM Applications, MITRE ATLAS).",
+    "summary": "DevSecOps and Cloud Security Engineer with 4+ years of experience securing the software delivery lifecycle and multi-cloud infrastructure on AWS and GCP. Builds security into CI/CD pipelines, manages infrastructure as code with Terraform, and automates security operations with Python. Reduced high/critical vulnerability findings by 75–80%, cut cloud costs by ~25–30%, and supported a SOC 2 Type 2 audit. Brings a background in penetration testing, incident response, and AI/LLM security.",
     "location": {
       "city": "Coimbatore",
       "countryCode": "IN",
