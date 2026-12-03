@@ -5,7 +5,7 @@
     "email": "snbhat0708@gmail.com",
     "url": "https://blog.homeserverfail.in",
     "phone": "+91 93192 25818",
-    "summary": "Cybersecurity Engineer with 4+ years spanning offensive security (Network & Web VAPT, adversarial AI/LLM testing) and security operations (SIEM engineering, detection, incident response) across multi-cloud environments (AWS/GCP). Performs end-to-end VAPT - reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting - and conducts source code review and threat modeling aligned to OWASP Top 10. Designed an internal AI security framework and led hands-on LLM testing (prompt injection, prompt leakage, training data poisoning, model evasion) mapped to OWASP Top 10 for LLM Applications and MITRE ATLAS. DevSecOps background (Kubernetes, Terraform, CI compliance scanning, secure SDLC) supports embedding security across the delivery pipeline. Reduced high/critical vulnerability findings by 75-80% and cut alert false positives by ~30%.",
+    "summary": "Cybersecurity Engineer with 5 years spanning offensive security (Network, Web & Mobile VAPT, adversarial AI/LLM testing) and security operations (SIEM engineering, detection, incident response) across multi-cloud environments (AWS/GCP). Performs end-to-end VAPT across network, web, and Android mobile applications - reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting - and conducts source code review, threat modeling, and security architecture reviews aligned to OWASP Top 10 and OWASP Mobile Top 10. Designed an internal AI security framework and led hands-on LLM testing (prompt injection, prompt leakage, training data poisoning, model evasion) mapped to OWASP Top 10 for LLM Applications and MITRE ATLAS. DevSecOps background (Kubernetes, Terraform, CI compliance scanning, secure SDLC) supports embedding security across the delivery pipeline. Reduced high/critical vulnerability findings by 75-80% and cut alert false positives by ~30%.",
     "location": {
       "city": "Coimbatore",
       "countryCode": "IN",
@@ -35,11 +35,10 @@
       "summary": "As a Senior Cybersecurity Engineer at Indsys holdings, I led security operations spanning network penetration testing, perimeter hardening, telemetry, and cloud infrastructure - strengthening the organization's security posture across on-premise and cloud environments.",
       "description": "",
       "highlights": [
-        "Performed end-to-end Network VAPT for clients encompassing reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting.",
+        "Performed end-to-end Network VAPT (penetration testing) for clients encompassing reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting.",
         "Designed and implemented network firewall rules and segmentation policies for on-premises infrastructure, hardening the network perimeter and controlling internal access paths.",
         "Instrumented Java and Python applications with OpenTelemetry and deployed the Grafana LGTM stack, delivering unified metrics, logs, and traces for improved visibility across services.",
         "Managed and optimized AWS cloud infrastructure for company services, achieving ~25-30% cost reduction through resource rightsizing, reserved instances, and usage audits.",
-        "Performed mobile application security testing on Android apps using MobSF and Frida, covering static/dynamic analysis and runtime instrumentation to identify insecure data handling and authentication flaws.",
         "Architected and implemented CI/CD pipelines for monolithic and microservice applications, streamlining deployment workflows and reducing release cycle time.",
         "Architected and operated a proof-of-concept multi-tenant ERPNext platform on a self-managed Kubernetes cluster, achieving per-tenant compute and storage isolation using ArgoCD ApplicationSets and Helm for GitOps-driven tenant onboarding."
       ]
@@ -51,7 +50,7 @@
       "endDate": "2025-10-01",
       "location": "",
       "url": "https://idfy.com",
-      "summary": "As a Senior Information Security Engineer at IDfy, I scaled SIEM coverage, tuned edge detections, and drove security automation across CI/CD and multi-cloud infrastructure, while standardizing the team's AI/LLM security review process.",
+      "summary": "As a Senior Information Security Engineer at IDfy, I scaled SIEM coverage, tuned edge detections, drove security automation across CI/CD and multi-cloud infrastructure, and led adversarial penetration testing (VAPT) of LLM-integrated features while standardizing the team's AI/LLM security review process.",
       "highlights": [
         "Enhanced multi-cloud SIEM with automated asset onboarding, reducing manual provisioning effort and improving detection coverage.",
         "Investigated alerts and conducted proactive threat hunts in Google Security Operations (Chronicle) using UDM search across GCP and Cloud Armor telemetry, feeding findings into detection tuning and incident response.",
@@ -59,7 +58,7 @@
         "Supported SOC 2 Type 2 audit by providing evidence for SIEM, vulnerability management, and incident response controls.",
         "Implemented network-layer geo-fencing across company services and applications, reducing inbound attack surface from out-of-scope regions.",
         "Implemented a CI compliance scanner running across all company repositories, surfacing policy drift early in the SDLC and shifting security left in the delivery pipeline.",
-        "Designed an internal AI security framework defining assessment triggers, threat models, and adversarial testing protocols for LLM-integrated features, and led hands-on testing for prompt injection, prompt leakage, training data poisoning, and model evasion aligned with OWASP Top 10 for LLM Applications and MITRE ATLAS."
+        "Designed an internal AI security framework defining assessment triggers, threat models, and adversarial testing protocols for LLM-integrated features, and led hands-on penetration testing for prompt injection, prompt leakage, training data poisoning, and model evasion aligned with OWASP Top 10 for LLM Applications and MITRE ATLAS."
       ]
     },
     {
@@ -68,14 +67,15 @@
       "url": "https://idfy.com",
       "startDate": "2022-07-01",
       "endDate": "2025-03-01",
-      "summary": "As an Information Security Engineer at IDfy, I built and operated the organization's core security operations platforms - centralized SIEM, incident response, and vulnerability management - while mentoring SOC analysts and partnering with engineering teams on secure-by-default practices.",
+      "summary": "As an Information Security Engineer at IDfy, I performed penetration testing and vulnerability assessments (VAPT) across web and mobile applications, built and operated the organization's core security operations platforms - centralized SIEM, incident response, and vulnerability management - while mentoring SOC analysts and partnering with engineering teams on secure-by-default practices.",
       "highlights": [
+        "Performed penetration testing and vulnerability assessments (VAPT) across company web applications and assets, including manual exploitation and OWASP Top 10 validation, reducing high/critical severity findings by 75-80%.",
+        "Performed mobile application security testing on Android apps using MobSF and Frida, covering static/dynamic analysis and runtime instrumentation to identify insecure data handling and authentication flaws aligned to OWASP Mobile Top 10.",
         "Built and operated a centralized multi-cloud Wazuh SIEM across AWS and GCP, tuning detection rules mapped to MITRE ATT&CK and providing endpoint monitoring through file integrity monitoring, configuration assessment, and active response.",
         "Investigated and responded to escalated security incidents, leading root cause analysis and implementing corrective measures, including detection and process improvements, to prevent recurrence.",
         "Trained and mentored L1 SOC analysts on triage and escalation, enabling them to handle critical cybersecurity incidents with speed and precision.",
         "Authored incident response playbooks for Web Application Firewall (WAF) and SIEM events.",
         "Piloted SOAR workflows (Shuffle, Windmill.dev) to automate incident response tasks.",
-        "Performed vulnerability assessments across company assets, reducing high/critical severity findings by 75-80%.",
         "Developed and maintained custom security scripts and tooling to automate routine operational tasks.",
         "Collaborated with development teams to ensure secure coding practices and adherence to security standards.",
         "Conducted regular information security training sessions for company employees."
@@ -87,8 +87,9 @@
       "url": "https://idfy.com",
       "startDate": "2022-01-01",
       "endDate": "2022-06-30",
-      "summary": "Performed comprehensive vulnerability assessments (VAPT) on critical applications, identifying and mitigating potential risks.",
+      "summary": "Performed penetration testing and comprehensive vulnerability assessments (VAPT) on critical web applications, identifying and manually validating potential risks.",
       "highlights": [
+        "Conducted web application penetration testing (VAPT) on critical applications, manually validating vulnerabilities aligned to OWASP Top 10.",
         "Collaborated with development teams to remediate identified vulnerabilities.",
         "Provided detailed vulnerability reports with remediation recommendations.",
         "Enhanced communication and collaboration between security and development teams."
@@ -132,16 +133,22 @@
       "keywords": [
         "Web Application Security",
         "API Security",
+        "Microservices Security",
         "OWASP Top 10",
+        "Secure Coding Practices",
         "Threat Modeling",
         "Secure Code Review (SAST)",
         "Security Architecture Review",
+        "Application Security Governance",
         "Secure SDLC / DevSecOps",
-        "Vulnerability Management"
+        "Vulnerability Management",
+        "OAuth 2.0 / OpenID Connect",
+        "JWT",
+        "SAML"
       ]
     },
     {
-      "name": "VAPT",
+      "name": "VAPT / Penetration Testing",
       "level": "Advanced",
       "keywords": [
         "Burp Suite",
@@ -150,10 +157,24 @@
         "Nmap",
         "Wireshark",
         "Network VAPT",
-        "Web Application Security",
+        "Web Application Pentesting",
+        "API Security Testing",
         "Manual Exploitation",
         "Source Code Review",
         "Remediation Reporting"
+      ]
+    },
+    {
+      "name": "Mobile Security",
+      "level": "Intermediate",
+      "keywords": [
+        "Android Application Security",
+        "OWASP Mobile Top 10",
+        "MobSF",
+        "Frida",
+        "Static & Dynamic Analysis (SAST/DAST)",
+        "Runtime Instrumentation",
+        "APK Analysis"
       ]
     },
     {
