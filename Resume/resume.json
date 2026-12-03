@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Sathya Narayana Bhat",
-    "label": "Security Operations & Detection Engineer",
+    "label": "Cybersecurity Engineer",
     "email": "snbhat0708@gmail.com",
     "url": "https://blog.homeserverfail.in",
     "phone": "+91 93192 25818",
-    "summary": "Cybersecurity Engineer with 4+ years in SIEM engineering, detection tuning, and incident response across multi-cloud environments (AWS/GCP). Built and operated SIEM platforms (Wazuh, Google Security Operations), authored incident response playbooks for WAF and SIEM events, piloted SOAR workflows (Shuffle, Windmill) for response automation, and trained L1 SOC analysts to handle critical incidents. Cut alert false positives by ~30% and reduced high/critical vulnerability findings by 75-80%. Offensive background in VAPT and adversarial AI/LLM testing (OWASP Top 10 for LLM Applications, MITRE ATLAS) informs detection design, and DevSecOps experience (Kubernetes, Terraform, Python) supports building automation that reduces analyst toil.",
+    "summary": "Cybersecurity Engineer with 4+ years spanning offensive security (Network & Web VAPT, adversarial AI/LLM testing) and security operations (SIEM engineering, detection, incident response) across multi-cloud environments (AWS/GCP). Performs end-to-end VAPT - reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting - and conducts source code review and threat modeling aligned to OWASP Top 10. Designed an internal AI security framework and led hands-on LLM testing (prompt injection, prompt leakage, training data poisoning, model evasion) mapped to OWASP Top 10 for LLM Applications and MITRE ATLAS. DevSecOps background (Kubernetes, Terraform, CI compliance scanning, secure SDLC) supports embedding security across the delivery pipeline. Reduced high/critical vulnerability findings by 75-80% and cut alert false positives by ~30%.",
     "location": {
       "city": "Coimbatore",
       "countryCode": "IN",
@@ -39,6 +39,7 @@
         "Designed and implemented network firewall rules and segmentation policies for on-premises infrastructure, hardening the network perimeter and controlling internal access paths.",
         "Instrumented Java and Python applications with OpenTelemetry and deployed the Grafana LGTM stack, delivering unified metrics, logs, and traces for improved visibility across services.",
         "Managed and optimized AWS cloud infrastructure for company services, achieving ~25-30% cost reduction through resource rightsizing, reserved instances, and usage audits.",
+        "Performed mobile application security testing on Android apps using MobSF and Frida, covering static/dynamic analysis and runtime instrumentation to identify insecure data handling and authentication flaws.",
         "Architected and implemented CI/CD pipelines for monolithic and microservice applications, streamlining deployment workflows and reducing release cycle time.",
         "Architected and operated a proof-of-concept multi-tenant ERPNext platform on a self-managed Kubernetes cluster, achieving per-tenant compute and storage isolation using ArgoCD ApplicationSets and Helm for GitOps-driven tenant onboarding."
       ]
@@ -126,6 +127,36 @@
   ],
   "skills": [
     {
+      "name": "Application Security",
+      "level": "Advanced",
+      "keywords": [
+        "Web Application Security",
+        "API Security",
+        "OWASP Top 10",
+        "Threat Modeling",
+        "Secure Code Review (SAST)",
+        "Security Architecture Review",
+        "Secure SDLC / DevSecOps",
+        "Vulnerability Management"
+      ]
+    },
+    {
+      "name": "VAPT",
+      "level": "Advanced",
+      "keywords": [
+        "Burp Suite",
+        "OWASP ZAP",
+        "Postman",
+        "Nmap",
+        "Wireshark",
+        "Network VAPT",
+        "Web Application Security",
+        "Manual Exploitation",
+        "Source Code Review",
+        "Remediation Reporting"
+      ]
+    },
+    {
       "name": "Incident Response",
       "level": "Advanced",
       "keywords": [
@@ -201,17 +232,6 @@
         "Cloud SQL",
         "IaC",
         "Cloudflare"
-      ]
-    },
-    {
-      "name": "VAPT",
-      "level": "Advanced",
-      "keywords": [
-        "Pentesting",
-        "Network VAPT",
-        "Web Application Security",
-        "Code Analysis",
-        "Automation"
       ]
     },
     {
@@ -327,23 +347,6 @@
         "Tech Stack: GitHub Actions, Node.js, jsonresume, HTML/CSS"
       ],
       "url": "https://github.com/Psycho-not0078/Resume-As-Code"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Research and Development",
-      "keywords": [
-        "Experimentation",
-        "Self Hosting Tools"
-      ]
-    },
-    {
-      "name": "Martial Arts",
-      "keywords": [
-        "Karate",
-        "Kobudo",
-        "Kalaripayattu"
-      ]
     }
   ]
 }
