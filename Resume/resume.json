@@ -1,28 +1,8 @@
 {
   "basics": {
     "name": "Sathya Narayana Bhat",
-    "label": "DevSecOps Engineer",
-    "email": "snbhat0708@gmail.com",
-    "url": "https://blog.homeserverfail.in",
-    "phone": "+91 93192 25818",
-    "summary": "DevSecOps Engineer with 5 years of experience securing the software delivery lifecycle and multi-cloud infrastructure on AWS and GCP. Builds security into CI/CD pipelines, manages infrastructure as code with Terraform, and automates security operations with Python. Reduced high/critical vulnerability findings by 75–80%, cut cloud costs by ~25–30%, and supported a SOC 2 Type 2 audit. Brings a background in penetration testing, incident response, and AI/LLM security.",
-    "location": {
-      "city": "Coimbatore",
-      "countryCode": "IN",
-      "region": "Tamil Nadu"
-    },
-    "profiles": [
-      {
-        "network": "LinkedIn",
-        "username": "sathya-narayana-bhat",
-        "url": "https://www.linkedin.com/in/sathya-narayana-bhat/"
-      },
-      {
-        "network": "GitHub",
-        "username": "Psycho-not0078",
-        "url": "https://github.com/Psycho-not0078"
-      }
-    ]
+    "label": "Cloud & Application Security Engineer - WAF & Security Operations",
+    "summary": "Security engineer with 5 years of experience in WAF operations, detection tuning, and incident response across AWS and GCP. Implemented AWS WAF and Google Cloud Armor rules with application-specific exceptions handled case by case, and reduced Cloud Armor false-positive alerts by ~30% through detection tuning and signature refinement. Skilled at separating false positives from genuine attack traffic, scoping exceptions narrowly, and keeping decisions documented and auditable. Authored WAF and SIEM incident response playbooks, supported a SOC 2 Type 2 audit with control evidence, and manages WAF policy as code with Terraform. Background in vulnerability management, penetration testing, and cloud security automation."
   },
   "work": [
     {
@@ -32,16 +12,15 @@
       "endDate": "2026-06-01",
       "location": "",
       "url": "https://indsysholdings.com/",
-      "summary": "As a Senior Cybersecurity Engineer at Indsys Holdings, I owned CI/CD pipelines, Kubernetes, and AWS infrastructure while leading network penetration testing and perimeter hardening across on-premise and cloud environments.",
+      "summary": "As a Senior Cybersecurity Engineer at Indsys Holdings, I led network penetration testing and perimeter hardening across on-premise and cloud environments, and owned CI/CD pipelines and AWS infrastructure.",
       "description": "",
       "highlights": [
-        "Architected and implemented GitHub Actions CI/CD pipelines for monolithic and microservice applications, streamlining deployment workflows and reducing release cycle time.",
-        "Created reusable Terraform modules to standardize VM provisioning, ensuring consistent, repeatable, and reviewable infrastructure builds.",
-        "Architected and operated a proof-of-concept multi-tenant ERPNext platform on a self-managed Kubernetes cluster, achieving per-tenant compute and storage isolation using ArgoCD ApplicationSets and Helm for GitOps-driven tenant onboarding.",
-        "Managed and optimized AWS cloud infrastructure for company services, achieving ~25-30% cost reduction through resource rightsizing, reserved instances, and usage audits.",
-        "Performed end-to-end Network VAPT for clients encompassing reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting.",
+        "Performed end-to-end Network VAPT for clients, covering reconnaissance, vulnerability scanning, manual exploitation, and risk-rated remediation reporting.",
         "Designed and implemented network firewall rules and segmentation policies for on-premises infrastructure, hardening the network perimeter and controlling internal access paths.",
-        "Instrumented Java and Python applications with OpenTelemetry and deployed the Grafana LGTM stack, delivering unified metrics, logs, and traces for infrastructure and application performance monitoring."
+        "Managed AWS infrastructure for company services, achieving ~25-30% cost reduction through rightsizing, reserved instances, and usage audits.",
+        "Built GitHub Actions CI/CD pipelines for monolithic and microservice applications and created reusable Terraform modules for consistent, reviewable infrastructure builds.",
+        "Deployed the Grafana LGTM stack with OpenTelemetry instrumentation, giving unified metrics, logs, and traces for infrastructure and application monitoring.",
+        "Built a proof-of-concept multi-tenant ERPNext platform on self-managed Kubernetes with ArgoCD ApplicationSets and Helm for GitOps-driven tenant onboarding."
       ]
     },
     {
@@ -51,16 +30,18 @@
       "endDate": "2025-10-01",
       "location": "",
       "url": "https://idfy.com",
-      "summary": "As a Senior Information Security Engineer at IDfy, I drove security automation across CI/CD and multi-cloud infrastructure, managed infrastructure as code, scaled SIEM coverage, and standardized the team's AI/LLM security review process.",
+      "summary": "As a Senior Information Security Engineer at IDfy, I owned WAF rule tuning and exception handling across AWS and GCP, scaled SIEM coverage, and drove security automation across CI/CD and multi-cloud infrastructure.",
       "highlights": [
-        "Implemented a CI compliance scanner integrated into the pipelines of all company repositories, combining Syft (SBOM generation), Grype (dependency vulnerability scanning), Gitleaks (secret detection), and Bearer CLI (SAST) among other tools to surface vulnerabilities, leaked secrets, and policy drift early in the SDLC.",
-        "Managed the team's cloud resources as code with Terraform, and maintained a reusable Terraform module for Google Cloud Armor (WAF), keeping WAF policy changes version-controlled, reviewable, and repeatable.",
-        "Enhanced multi-cloud SIEM with automated asset onboarding, reducing manual provisioning effort and improving detection coverage.",
-        "Supported SOC 2 Type 2 audit by providing evidence for SIEM, vulnerability management, and incident response controls.",
-        "Designed an internal AI security framework defining assessment triggers, threat models, and adversarial testing protocols for LLM-integrated features, and led hands-on testing for prompt injection, prompt leakage, training data poisoning, and model evasion aligned with OWASP Top 10 for LLM Applications and MITRE ATLAS.",
-        "Implemented network-layer geo-fencing across company services and applications, reducing inbound attack surface from out-of-scope regions.",
+        "Implemented and tuned WAF rules on AWS WAF and Google Cloud Armor, handling exceptions on a per-application, case-by-case basis so protections stayed in place for everything outside the affected traffic.",
+        "Applied expiry to temporary Google Cloud Armor rules and exceptions so they were removed once no longer needed, rather than lingering as permanent gaps in protection.",
         "Reduced false positives in Google Cloud Armor (WAF) alerts by ~30% through detection tuning and signature refinement.",
-        "Investigated alerts and conducted proactive threat hunts in Google Security Operations (Chronicle) using UDM search across GCP and Cloud Armor telemetry, feeding findings into detection tuning and incident response."
+        "Analyzed WAF telemetry and blocked requests in Google Security Operations (Chronicle) using UDM search, separating false positives from real attack activity and feeding findings into rule tuning and incident response.",
+        "Maintained a reusable Terraform module for Google Cloud Armor (WAF), keeping policy and exception changes version-controlled, reviewable, and repeatable.",
+        "Supported the SOC 2 Type 2 audit by providing evidence for SIEM, vulnerability management, and incident response controls.",
+        "Implemented network-layer geo-fencing across company services and applications, reducing inbound attack surface from out-of-scope regions.",
+        "Enhanced the multi-cloud SIEM with automated asset onboarding, reducing manual provisioning effort and improving detection coverage.",
+        "Implemented a CI compliance scanner across all company repositories (Syft, Grype, Gitleaks, Bearer CLI, among others) to surface vulnerabilities, leaked secrets, and policy drift early in the SDLC.",
+        "Designed an internal AI security framework for LLM-integrated features, aligned with OWASP Top 10 for LLM Applications and MITRE ATLAS."
       ]
     },
     {
@@ -69,17 +50,17 @@
       "url": "https://idfy.com",
       "startDate": "2022-07-01",
       "endDate": "2025-03-01",
-      "summary": "As an Information Security Engineer at IDfy, I ran vulnerability management, built security automation and monitoring platforms, and partnered with engineering teams on secure coding and remediation.",
+      "summary": "As an Information Security Engineer at IDfy, I handled WAF and SIEM operations, incident response, and vulnerability management, working closely with engineering teams on remediation.",
       "highlights": [
-        "Ran vulnerability assessments across company assets and drove remediation with engineering teams, reducing high/critical severity findings by 75-80%.",
-        "Partnered with development teams on secure coding practices, providing remediation guidance for code-level vulnerabilities identified through VAPT and code analysis.",
-        "Developed and maintained custom security scripts and tooling in Python and Bash to automate routine security operations.",
-        "Managed the team's cloud resources and Google Cloud Armor (WAF) configuration as code through a Terragrunt repository, keeping infrastructure and WAF changes version-controlled and consistent across environments.",
-        "Piloted SOAR workflows (Shuffle, Windmill.dev) integrating security tools via their APIs to automate incident response tasks.",
-        "Built and operated a centralized multi-cloud Wazuh SIEM across AWS and GCP for infrastructure security monitoring, with detection rules mapped to MITRE ATT&CK, file integrity monitoring, configuration assessment, and active response.",
+        "Configured and managed Google Cloud Armor (WAF) as code through a Terragrunt repository, keeping WAF and infrastructure changes version-controlled and consistent across environments.",
+        "Worked with application, cloud, and infrastructure teams to troubleshoot blocked traffic and apply application-specific WAF exceptions, evaluating each case before adjusting rules.",
+        "Authored incident response playbooks for Web Application Firewall (WAF) and SIEM events, standardizing triage, escalation, and documentation.",
         "Investigated and responded to escalated security incidents, leading root cause analysis and implementing detection and process improvements to prevent recurrence.",
-        "Authored incident response playbooks for Web Application Firewall (WAF) and SIEM events.",
-        "Trained and mentored L1 SOC analysts on triage and escalation, and conducted regular security awareness training for employees."
+        "Built and operated a centralized multi-cloud Wazuh SIEM across AWS and GCP, with detection rules mapped to MITRE ATT&CK, file integrity monitoring, configuration assessment, and active response.",
+        "Trained and mentored L1 SOC analysts on triage and escalation, and ran regular security awareness training for employees.",
+        "Ran vulnerability assessments across company assets and drove remediation with engineering teams, reducing high/critical findings by 75-80%.",
+        "Partnered with developers on secure coding, providing remediation guidance for code-level vulnerabilities found through VAPT and code analysis.",
+        "Developed Python and Bash tooling to automate routine security operations, and piloted SOAR workflows (Shuffle, Windmill.dev) to automate incident response tasks."
       ]
     },
     {
@@ -88,11 +69,10 @@
       "url": "https://idfy.com",
       "startDate": "2022-01-01",
       "endDate": "2022-06-30",
-      "summary": "Performed comprehensive vulnerability assessments (VAPT) on critical applications, identifying and mitigating potential risks.",
+      "summary": "Performed vulnerability assessments (VAPT) on critical applications, identifying and mitigating potential risks.",
       "highlights": [
         "Identified vulnerabilities in critical applications and provided detailed reports with code-level remediation guidance.",
-        "Worked with development teams through remediation and retesting of identified vulnerabilities.",
-        "Improved communication and collaboration between security and development teams."
+        "Worked with development teams through remediation and retesting of identified vulnerabilities."
       ]
     }
   ],
@@ -128,100 +108,19 @@
   ],
   "skills": [
     {
-      "name": "DevSecOps & CI/CD Security",
+      "name": "WAF & Application Security Operations",
       "level": "Advanced",
       "keywords": [
-        "CI/CD pipeline security",
-        "GitHub Actions",
-        "GitLab",
-        "SAST (Bearer CLI)",
-        "SCA & SBOM (Syft, Grype)",
-        "Secret scanning (Gitleaks)",
-        "Shift-left security",
-        "Docker",
-        "Kubernetes",
-        "Helm",
-        "Kustomize",
-        "ArgoCD (GitOps)",
-        "Forgejo"
-      ]
-    },
-    {
-      "name": "Security Automation & Scripting",
-      "level": "Advanced",
-      "keywords": [
-        "Python",
-        "Bash",
-        "Security tool API integrations",
-        "SOAR (Shuffle, Windmill)",
-        "CLI tooling",
-        "Alert automation"
-      ]
-    },
-    {
-      "name": "Application Security & Secure Coding",
-      "level": "Advanced",
-      "keywords": [
-        "Secure coding practices",
+        "AWS WAF",
+        "Google Cloud Armor",
+        "WAF rule creation & tuning",
+        "Application-specific exceptions",
+        "Time-bound (expiring) rules",
+        "False-positive analysis",
+        "Blocked request & log analysis",
         "OWASP Top 10",
-        "Web application security",
-        "Code analysis",
-        "Remediation guidance",
-        "Threat modeling"
-      ]
-    },
-    {
-      "name": "Cloud Security & Infrastructure as Code",
-      "level": "Advanced",
-      "keywords": [
-        "Terraform (reusable modules)",
-        "Terragrunt",
-        "Packer",
-        "AWS",
-        "GCP",
-        "GKE",
-        "Cloud SQL",
-        "Cloudflare",
-        "Secrets management",
-        "Cloud cost optimization"
-      ]
-    },
-    {
-      "name": "Vulnerability Management & VAPT",
-      "level": "Advanced",
-      "keywords": [
-        "Vulnerability management",
-        "Network VAPT",
-        "Pentesting",
-        "Risk-rated remediation reporting",
-        "Compliance (SOC 2 Type 2)"
-      ]
-    },
-    {
-      "name": "AI/LLM Security",
-      "level": "Advanced",
-      "keywords": [
-        "OWASP Top 10 for LLM Applications",
-        "MITRE ATLAS Framework",
-        "Prompt Injection",
-        "Prompt Leakage",
-        "Training Data Poisoning",
-        "Model Evasion",
-        "LLM Red Teaming",
-        "AI Threat Modeling",
-        "Self-hosted LLMs (Gemma, Bonsai)"
-      ]
-    },
-    {
-      "name": "Network Security",
-      "level": "Advanced",
-      "keywords": [
-        "Firewall design & network segmentation",
-        "WAF (Google Cloud Armor)",
         "Geo-fencing / edge access control",
-        "Cloudflare Tunnels (zero-trust network access)",
-        "DNS, reverse proxy & ingress",
-        "Network monitoring & log analytics"
+        "WAF as code (Terraform, Terragrunt)"
       ]
     },
     {
@@ -231,60 +130,70 @@
         "SIEM",
         "Google Security Operations (Chronicle)",
         "Wazuh",
-        "SOAR (Shuffle, Windmill)",
-        "Endpoint monitoring & active response",
-        "Playbooks",
+        "Incident response playbooks",
         "Root Cause Analysis",
         "Threat hunting",
-        "Detection engineering"
+        "Detection engineering",
+        "SOAR (Shuffle, Windmill)"
+      ]
+    },
+    {
+      "name": "Cloud Security & Infrastructure as Code",
+      "level": "Advanced",
+      "keywords": [
+        "AWS",
+        "GCP",
+        "Terraform (reusable modules)",
+        "Terragrunt",
+        "Secrets management",
+        "Cloud cost optimization"
+      ]
+    },
+    {
+      "name": "Governance, Risk & Audit",
+      "level": "Advanced",
+      "keywords": [
+        "SOC 2 Type 2 evidence support",
+        "Risk assessment & remediation reporting",
+        "Security documentation & traceability",
+        "Vulnerability management",
+        "MITRE ATT&CK"
+      ]
+    },
+    {
+      "name": "Network Security",
+      "level": "Advanced",
+      "keywords": [
+        "Firewall design & network segmentation",
+        "Network VAPT",
+        "Cloudflare (Tunnels, DNS)",
+        "DNS, reverse proxy & ingress",
+        "Network monitoring & log analytics"
+      ]
+    },
+    {
+      "name": "DevSecOps & Automation",
+      "level": "Advanced",
+      "keywords": [
+        "GitHub Actions",
+        "CI/CD pipeline security",
+        "SAST, SCA & secret scanning",
+        "Python",
+        "Bash",
+        "Docker",
+        "Kubernetes",
+        "ArgoCD"
       ]
     },
     {
       "name": "Observability & Log Analytics",
-      "level": "Advanced",
+      "level": "Intermediate",
       "keywords": [
         "OpenTelemetry",
-        "Grafana",
-        "Loki",
-        "Mimir",
-        "Tempo",
+        "Grafana (Loki, Mimir, Tempo)",
         "Elastic Stack",
         "OpenSearch",
-        "Logstash and Filebeat",
-        "Fluentd and Fluent Bit",
         "Query languages (KQL/SPL/Lucene)"
-      ]
-    },
-    {
-      "name": "Software Development",
-      "level": "Advanced",
-      "keywords": [
-        "Java",
-        "JavaScript",
-        "Node.js",
-        "MySQL",
-        "Agile Development Lifecycle",
-        "Jira"
-      ]
-    },
-    {
-      "name": "Security Frameworks",
-      "level": "Advanced",
-      "keywords": [
-        "MITRE ATT&CK",
-        "MITRE ATLAS",
-        "Threat Detection",
-        "Threat Intelligence",
-        "Active Directory"
-      ]
-    },
-    {
-      "name": "Operating Systems",
-      "level": "Advanced",
-      "keywords": [
-        "Linux (Debian, Fedora, Arch etc.)",
-        "Windows",
-        "macOS"
       ]
     }
   ],
@@ -320,6 +229,16 @@
       ]
     },
     {
+      "name": "Automated Resume Pipeline",
+      "startDate": "2025",
+      "description": " ",
+      "highlights": [
+        "Designed a GitHub Actions pipeline that renders a JSON-sourced resume to PDF on every commit, with dependency caching, schema validation, HTML-to-PDF conversion, and versioned GitHub Release publication.",
+        "Forked and customized a jsonresume theme to meet ATS and visual requirements.",
+        "Tech Stack: GitHub Actions, Node.js, jsonresume, HTML/CSS"
+      ]
+    },
+    {
       "name": "Vaultify - Secrets Manager",
       "startDate": "2023-01",
       "endDate": "2023-01",
@@ -329,19 +248,7 @@
         "Security-by-design: secrets stored only in encrypted form and the master key never written to disk.",
         "Wrote documentation and setup scripts enabling developer onboarding within minutes.",
         "Tech Stack: Python, Redis, Flask"
-      ],
-      "url": "https://github.com/gyaneshpande/vaultify/"
-    },
-    {
-      "name": "Automated Resume Pipeline",
-      "startDate": "2025",
-      "description": " ",
-      "highlights": [
-        "Designed a GitHub Actions pipeline that renders a JSON-sourced resume to PDF on every commit, with dependency caching, schema validation, HTML-to-PDF conversion, and versioned GitHub Release publication.",
-        "Forked and customized a jsonresume theme to meet ATS and visual requirements.",
-        "Tech Stack: GitHub Actions, Node.js, jsonresume, HTML/CSS"
-      ],
-      "url": "https://github.com/Psycho-not0078/Resume-As-Code"
+      ]
     }
   ]
 }
