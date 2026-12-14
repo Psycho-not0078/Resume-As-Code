@@ -2,7 +2,27 @@
   "basics": {
     "name": "Sathya Narayana Bhat",
     "label": "Cloud & Application Security Engineer - WAF & Security Operations",
-    "summary": "Security engineer with 5 years of experience in WAF operations, detection tuning, and incident response across AWS and GCP. Implemented AWS WAF and Google Cloud Armor rules with application-specific exceptions handled case by case, and reduced Cloud Armor false-positive alerts by ~30% through detection tuning and signature refinement. Skilled at separating false positives from genuine attack traffic, scoping exceptions narrowly, and keeping decisions documented and auditable. Authored WAF and SIEM incident response playbooks, supported a SOC 2 Type 2 audit with control evidence, and manages WAF policy as code with Terraform. Background in vulnerability management, penetration testing, and cloud security automation."
+    "email": "snbhat0708@gmail.com",
+    "url": "https://blog.homeserverfail.in",
+    "phone": "+91 93192 25818",
+    "summary": "Security engineer with 5 years of experience in WAF operations, detection tuning, and incident response across AWS and GCP. Implemented AWS WAF and Google Cloud Armor rules with application-specific exceptions handled case by case, and reduced Cloud Armor false-positive alerts by ~30% through detection tuning and signature refinement. Skilled at separating false positives from genuine attack traffic, scoping exceptions narrowly, and keeping decisions documented and auditable. Authored WAF and SIEM incident response playbooks, supported a SOC 2 Type 2 audit with control evidence, and manages WAF policy as code with Terraform. Background in vulnerability management, penetration testing, and cloud security automation.",
+    "location": {
+      "city": "Coimbatore",
+      "countryCode": "IN",
+      "region": "Tamil Nadu"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "sathya-narayana-bhat",
+        "url": "https://www.linkedin.com/in/sathya-narayana-bhat/"
+      },
+      {
+        "network": "GitHub",
+        "username": "Psycho-not0078",
+        "url": "https://github.com/Psycho-not0078"
+      }
+    ]
   },
   "work": [
     {
@@ -198,22 +218,10 @@
     }
   ],
   "languages": [
-    {
-      "language": "English",
-      "fluency": "Fluent"
-    },
-    {
-      "language": "Tamil",
-      "fluency": "Fluent"
-    },
-    {
-      "language": "Hindi",
-      "fluency": "Fluent"
-    },
-    {
-      "language": "Japanese",
-      "fluency": "Beginner"
-    }
+    { "language": "English", "fluency": "Fluent" },
+    { "language": "Tamil", "fluency": "Fluent" },
+    { "language": "Hindi", "fluency": "Fluent" },
+    { "language": "Japanese", "fluency": "Beginner" }
   ],
   "projects": [
     {
@@ -236,7 +244,8 @@
         "Designed a GitHub Actions pipeline that renders a JSON-sourced resume to PDF on every commit, with dependency caching, schema validation, HTML-to-PDF conversion, and versioned GitHub Release publication.",
         "Forked and customized a jsonresume theme to meet ATS and visual requirements.",
         "Tech Stack: GitHub Actions, Node.js, jsonresume, HTML/CSS"
-      ]
+      ],
+      "url": "https://github.com/Psycho-not0078/Resume-As-Code"
     },
     {
       "name": "Vaultify - Secrets Manager",
@@ -248,7 +257,8 @@
         "Security-by-design: secrets stored only in encrypted form and the master key never written to disk.",
         "Wrote documentation and setup scripts enabling developer onboarding within minutes.",
         "Tech Stack: Python, Redis, Flask"
-      ]
+      ],
+      "url": "https://github.com/gyaneshpande/vaultify/"
     }
   ]
 }
